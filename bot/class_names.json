@@ -1,1 +1,7 @@
-
+{
+    "0": "Bacterial_Wilt",
+    "1": "Downy_mildew",
+    "2": "Healthy_leaves",
+    "3": "Powdery_mildew",
+    "4": "not_leaf"
+}
