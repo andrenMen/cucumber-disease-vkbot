@@ -1,9 +1,6 @@
 # Секреты
 .env
 
-# Модель 
-*.h5
-
 # Python
 __pycache__/
 *.pyc
