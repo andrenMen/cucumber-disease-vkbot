@@ -1,1 +1,8 @@
-
+vk-api==11.10.1
+tensorflow==2.13.0
+tensorflow-metal==1.1
+python-dotenv
+Pillow
+numpy
+h5py
+requests
