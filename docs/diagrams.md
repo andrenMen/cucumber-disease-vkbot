@@ -8,7 +8,7 @@
 бот (VK API, longpoll), технологии (Python, TensorFlow, vk_api),
 документация (статья, диаграммы).
 
-## 2. IDEF0 — контекстная диаграмма A-0
+## 2. IDEF0 – контекстная диаграмма A-0
 ![IDEF0](diagrams/idef0.png)
 
 - **Вход**: фото листа огурца (JPG/PNG)
@@ -16,14 +16,14 @@
 - **Управление**: правила VK API, список 5 классов, порог уверенности
 - **Механизм**: Python 3.9, TensorFlow 2.13, MobileNetV2, vk_api, Pillow, NumPy
 
-## 3. DFD — потоки данных
+## 3. DFD – потоки данных
 ![DFD](diagrams/dfd.png)
 
 Пользователь VK → VK API → бот (bot.py) → preprocess (resize 224×224,
 normalize) → модель MobileNetV2 → вероятности классов → класс + % + текст →
 VK API → пользователь.
 
-## 4. BPMN — процесс обработки сообщения
+## 4. BPMN – процесс обработки сообщения
 ![BPMN](diagrams/bpmn.png)
 
 Дорожки: Пользователь / VK API / Бот.
