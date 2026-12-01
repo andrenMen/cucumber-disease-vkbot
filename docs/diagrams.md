@@ -29,14 +29,3 @@ VK API → пользователь.
 Дорожки: Пользователь / VK API / Бот.
 Сценарий: сообщение → longpoll event → есть фото? → нет: «Прикрепите фото» →
 да: скачать → preprocess → predict → сформировать ответ → отправить.
-
-## 5. Модель данных
-![Data-model](diagrams/data-model.png)
-
-Сущности:
-- **Пользователь**: vk_id, peer_id
-- **Сообщение**: message_id, peer_id, text, attachments
-- **Фото**: photo_url, sizes[]
-- **Диагноз**: class_name, confidence, ru_name, description
-
-Связи: Пользователь 1:N Сообщение; Сообщение 1:1 Фото; Фото 1:1 Диагноз.
