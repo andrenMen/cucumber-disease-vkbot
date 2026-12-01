@@ -2,13 +2,15 @@
 Собственный датасет (не Kaggle).
 
 ## Структура датасета
+
+```text
 cucumber_Leaf_Disease/
 ├── train/
-│   ├── Bacterial_Wilt/       
-│   ├── Downy_mildew/         
-│   ├── Healthy_leaves/       
-│   ├── Powdery_mildew/       
-│   └── not_leaf/             
+│   ├── Bacterial_Wilt/
+│   ├── Downy_mildew/
+│   ├── Healthy_leaves/
+│   ├── Powdery_mildew/
+│   └── not_leaf/
 └── test/
     ├── Bacterial_Wilt/
     ├── Downy_mildew/
